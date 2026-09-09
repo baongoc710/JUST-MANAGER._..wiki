@@ -211,7 +211,7 @@ Course is stored
 
 Each time I add a new course, the vector grows.
 
-## View Course (**mới làm hnay**)
+## View Course (**in progress**)
 
 When the user chooses **View Course**, the program first checks whether there are any courses.
 
@@ -286,7 +286,7 @@ Access each course using index
 
 The next features to build are:
 
-- [ ] Choose a specific course
+- [ ] Choose a specific course ✅9/9/26
 - [ ] Edit a course
 - [ ] Archive a course
 

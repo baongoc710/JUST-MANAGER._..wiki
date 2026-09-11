@@ -287,7 +287,7 @@ Access each course using index
 The next features to build are:
 
 - [ ] Choose a specific course ✅9/9/26
-- [ ] Edit a course
+- [ ] Edit a course ✅11/9/26
 - [ ] Archive a course
 
 After that, I can move into **CRUD**.
